@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "Real Estate Salary Calculator (MVP)",
+  "version": "1.0.0",
+  "description": "On listing pages, estimates monthly payment and the salary needed based on housing/DTI rules.",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "*://*.zillow.com/*",
+    "*://*.redfin.com/*",
+    "*://*.realtor.com/*",
+    "*://*.homes.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.zillow.com/*",
+        "*://*.redfin.com/*",
+        "*://*.realtor.com/*",
+        "*://*.homes.com/*"
+      ],
+      "js": ["calc.js", "content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

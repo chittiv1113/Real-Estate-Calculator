@@ -1,0 +1,117 @@
+#resc_btn {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 2147483647;
+  padding: 10px 12px;
+  border-radius: 999px;
+  background: #111;
+  color: #fff;
+  font: 13px/1.2 system-ui, -apple-system, Segoe UI, Roboto, Arial;
+  cursor: pointer;
+  user-select: none;
+  box-shadow: 0 8px 24px rgba(0,0,0,.2);
+}
+
+#resc_panel {
+  position: fixed;
+  right: 16px;
+  bottom: 64px;
+  width: 340px;
+  max-width: calc(100vw - 32px);
+  z-index: 2147483647;
+  background: #fff;
+  color: #111;
+  border: 1px solid rgba(0,0,0,.12);
+  border-radius: 14px;
+  box-shadow: 0 12px 40px rgba(0,0,0,.18);
+  font: 13px/1.35 system-ui, -apple-system, Segoe UI, Roboto, Arial;
+  overflow: hidden;
+}
+
+#resc_panel header {
+  padding: 10px 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid rgba(0,0,0,.08);
+  background: rgba(0,0,0,.02);
+}
+
+#resc_panel header .title {
+  font-weight: 600;
+}
+
+#resc_panel header button {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 14px;
+  padding: 6px 8px;
+  border-radius: 10px;
+}
+
+#resc_panel header button:hover {
+  background: rgba(0,0,0,.06);
+}
+
+#resc_panel .body {
+  padding: 12px;
+  display: grid;
+  gap: 10px;
+}
+
+#resc_panel label {
+  display: grid;
+  gap: 4px;
+}
+
+#resc_panel input, #resc_panel select {
+  padding: 8px 10px;
+  border: 1px solid rgba(0,0,0,.15);
+  border-radius: 10px;
+  outline: none;
+  background: #fff;
+}
+
+#resc_panel input:focus, #resc_panel select:focus {
+  border-color: rgba(0,0,0,.35);
+}
+
+#resc_panel .row2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+#resc_panel .out {
+  margin-top: 6px;
+  padding: 10px;
+  border-radius: 12px;
+  background: rgba(0,0,0,.03);
+  display: grid;
+  gap: 6px;
+}
+
+#resc_panel .out .big {
+  font-weight: 700;
+}
+
+#resc_panel .muted {
+  color: rgba(0,0,0,.6);
+  font-size: 12px;
+}
+
+#resc_panel .pill {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: rgba(0,0,0,.06);
+  font-size: 12px;
+}
+
+#resc_panel .hint {
+  margin-top: 2px;
+  color: rgba(0,0,0,.55);
+  font-size: 12px;
+}
